@@ -1,0 +1,1 @@
+Aangezien ik bij dit project eigenlijk alleen mijn al bestaande visitekaartje moest updaten ben ik verder niet door de ontwerpfase heen gegaan.
