@@ -1,0 +1,1 @@
+Tijdens de analyseer fase heb ik mijn persoonlijke gegevens die ik nodig ga hebben tijdens het bouwen in de "Who is FDND" api gezet. Daarna heb ik de leertaak geforkt, de benodigde node mudules geinstalleerd en kon ik meteen gaan bouwen.
