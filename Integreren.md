@@ -1,0 +1,1 @@
+Het integreren van een website waar gebruik werd gemaakt van node.js duurde iets langer dan normaal maar verder was het een erg simpel proces. Ik heb een account gemaakt bij cyclic en die geconnect aan mijn github account. Zo kon ik vanaf daar een repo kiezen die ik live wilde zetten. Toen het eenmaal live stond kon verder gewoon commiten en pushen vanuit github desktop.
